@@ -1,0 +1,3 @@
+Expect: [32;1mWould you like fries with that?[0m
+   Got: [33;1m4
+exit=124    # command: timeout 25 ./test  (killed by the 25s timeout; did not converge)

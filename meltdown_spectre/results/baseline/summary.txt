@@ -1,0 +1,21 @@
+Spectre v1 run summary  2026-11-05T19:45:50.153968
+binary: /home/vboxuser/ms_lab/spectre-attack-demo/spectre_build
+secret (34 bytes): 'This is some sample sensitive data'
+metric: byte = program's best-guess value == target byte; clean = that byte was also marked Success
+runs: 10
+
+run  correct  clean  full  time(s)
+  1    20/34    17    n    4.48
+  2     6/34     6    n    5.25
+  3     7/34     7    n    4.15
+  4    34/34    34    Y    0.77
+  5    13/34    10    n    3.79
+  6     2/34     2    n    4.61
+  7    11/34     9    n    3.55
+  8    33/34    31    n    0.51
+  9    31/34    29    n    2.56
+ 10    31/34    29    n    0.94
+
+byte accuracy (best-guess) = 188/340 = 55.3%
+clean (Success) accuracy   = 174/340 = 51.2%
+full-recovery rate         = 1/10 = 10.0%

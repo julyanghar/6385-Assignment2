@@ -1,0 +1,8 @@
+# Local installation images and virtual machine disks
+*.iso
+*.vdi
+*.vmdk
+*.vhd
+*.vhdx
+*.qcow2
+*.ova

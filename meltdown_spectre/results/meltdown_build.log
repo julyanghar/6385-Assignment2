@@ -1,0 +1,13 @@
+make -C libkdump
+make[1]: Entering directory '/home/vboxuser/ms_lab/meltdown/libkdump'
+gcc -c -m64 -fPIC libkdump.c -o libkdump.o -O3 -pthread -Wno-attributes
+ar rcs libkdump.a libkdump.o 
+gcc -shared -m64 -Wl,-soname,libkdump.so -o libkdump.so libkdump.o -O3 -pthread -Wno-attributes
+make[1]: Leaving directory '/home/vboxuser/ms_lab/meltdown/libkdump'
+gcc kaslr.c -o kaslr -m64 -Llibkdump -Ilibkdump -lkdump -static -O3 -pthread -Wno-attributes -m64
+gcc memdump.c -o memdump -m64 -Llibkdump -Ilibkdump -lkdump -static -O3 -pthread -Wno-attributes -m64
+gcc memory_filler.c -o memory_filler -m64 -Llibkdump -Ilibkdump -lkdump -static -O3 -pthread -Wno-attributes -m64
+gcc physical_reader.c -o physical_reader -m64 -Llibkdump -Ilibkdump -lkdump -static -O3 -pthread -Wno-attributes -m64
+gcc reliability.c -o reliability -m64 -Llibkdump -Ilibkdump -lkdump -static -O3 -pthread -Wno-attributes -m64
+gcc secret.c -o secret -m64 -Llibkdump -Ilibkdump -lkdump -static -O3 -pthread -Wno-attributes -m64
+gcc test.c -o test -m64 -Llibkdump -Ilibkdump -lkdump -static -O3 -pthread -Wno-attributes -m64

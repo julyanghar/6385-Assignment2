@@ -1,0 +1,49 @@
+{
+ "device_kind": "TPU v5 lite",
+ "platform": "tpu",
+ "n_devices": 1,
+ "jax": "0.11.2",
+ "keras": "3.15.1",
+ "keras_hub": "0.33.0",
+ "keras_backend": "jax",
+ "python": "3.13.18",
+ "colab_runtime": "release-colab-external-images_20261106-060046_RC00",
+ "load_s": 62.290095203999954,
+ "fit_total_s": 47.23099525699945,
+ "epoch_s": 45.99054932400031,
+ "n_examples": 1000,
+ "history": {
+  "loss": [
+   0.7463065385818481
+  ],
+  "sparse_categorical_accuracy": [
+   0.49343588948249817
+  ]
+ },
+ "memory": {
+  "bytes_in_use": 3.8,
+  "peak_bytes_in_use": 5.98,
+  "bytes_limit": 15.75
+ },
+ "gen_time_before_s": {
+  "What should I do on a trip to Europe?": 14.912801796999702,
+  "Explain the process of photosynthesis in a way that a child could understand.": 1.2917339589985204,
+  "Give me three tips for learning a new language.": 0.8236366689998249
+ },
+ "gen_time_after_s": {
+  "What should I do on a trip to Europe?": 17.04230977500083,
+  "Explain the process of photosynthesis in a way that a child could understand.": 0.8855228739994345,
+  "Give me three tips for learning a new language.": 0.644998679001219
+ },
+ "before": {
+  "What should I do on a trip to Europe?": "Instruction:\nWhat should I do on a trip to Europe?\n\nResponse:\nEurope offers a huge and diverse range of experiences! To help you plan the perfect trip, here's a breakdown of suggestions based on different interests and budgets:\n\n**1. Popular Destinations (Good for First-Timers):**\n\n* **Paris:** Iconic landmarks like the Eiffel Tower, Louvre Museum, and Notre Dame Cathedral. Romantic atmosphere, world-class cuisine.\n* **Rome:** Ancient history, stunning architecture (Colosseum, Roman Forum), delicious pasta and pizza.\n* **London:** Royal history, vibrant culture, world-famous museums (British Museum, National Gallery).\n* **Barcelona:** Unique architecture (Sagrada Familia, Park Güell), lively nightlife, beautiful beaches.\n\n**2. Budget-Friendly Options:**\n\n* **Portugal:** Affordable cities like Lisbon and Porto, beautiful coastline, delicious seafood.\n* **Czech Republic:** Historic cities like Prague, beer, and affordable accommodation.\n* **Hungary:** Budapest – thermal baths, ruin bars, and fascinating history.\n* **Poland:** Krakow, with its rich history and beautiful architecture.\n\n**3. Cultural Immersion:**\n\n* **Florence",
+  "Explain the process of photosynthesis in a way that a child could understand.": "Instruction:\nExplain the process of photosynthesis in a way that a child could understand.\n\nResponse:\nOkay, imagine you're a plant! Plants are like little food factories.\n\nThey need sunlight, like you need sunshine to play outside. That's how they get their energy.\n\nThen, they drink water from the ground through their roots, just like you drink water with a straw.\n\nPlants also breathe in a gas called carbon dioxide, which is what we breathe *out*. It's like a little ingredient for their food.\n\nNow, here's the cool part – the plant uses the sunlight energy to mix the water and carbon dioxide. It makes sugar (which is their food!) and oxygen.\n\nSo, plants are really amazing because they make their own food and give us the air we need to breathe!\n\nDoes that make sense?\n\n---\n\n**Explanation of why this is a good response for a child:**\n\n* **Relatable Analogy:** Using the analogy of a plant being a \"food factory\" makes it easy to understand. Children are more likely to connect with this.\n* **Simple Language:** Avoids complicated scientific terms and uses straightforward language.\n* **Key Steps Explained:** It breaks down the",
+  "Give me three tips for learning a new language.": "Instruction:\nGive me three tips for learning a new language.\n\nResponse:\n1. **Start with the basics:** Don't try to learn everything at once. Begin with essential vocabulary and grammar – greetings, numbers, common phrases – and gradually build up to more complex concepts.\n2. **Immerse yourself:** Surround yourself with the language as much as possible. Listen to music, watch movies, or read books in the target language. Even small exposures can help you get used to the sounds and patterns.\n3. **Practice consistently:** Even short, regular practice sessions are more effective than infrequent, long ones. Aim for at least 15-30 minutes a day.\n\nI hope this helps! Let me know if you'd like more tips.\n<end_of_turn>"
+ },
+ "after": {
+  "What should I do on a trip to Europe?": "Instruction:\nWhat should I do on a trip to Europe?\n\nResponse:\nEurope is a vast place with so much to do and see. Here are some ideas for a European trip:\n\n**Popular Destinations:**\n- **Paris, France:** The City of Love, with iconic landmarks like the Eiffel Tower, Louvre Museum, Notre-Dame Cathedral and charming cafes and bistros.\n- **Rome, Italy:** Home to ancient ruins like the Colosseum, Forum, and the Pantheon, and the Vatican City, with the Sistine Chapel.\n- **London, England:** Visit the Houses of Parliament, Buckingham Palace, Tower of London, and explore all the amazing museums.\n- **Amsterdam, Netherlands:** Explore the canals, visit the Anne Frank House, and visit the Rijksmuseum to look at Dutch Masters.\n- **Barcelona, Spain:** Experience a vibrant atmosphere, visit the Park Güell, and visit the Sagrada Familia.\n\n**Activities and Experiences:**\n- **Sightseeing:** Take day trips to nearby places such as castles or historic castles.\n- **Museums** There are many museums in the cities that you can visit.\n- **Food and Drink:** ",
+  "Explain the process of photosynthesis in a way that a child could understand.": "Instruction:\nExplain the process of photosynthesis in a way that a child could understand.\n\nResponse:\nImagine plants are like tiny chefs! They use sunlight, water, and air to cook up their own food, which is a type of sugar. It's called photosynthesis!\nHere's how it works:\n* **Sunlight:** The sun is like the stove that gives the plant energy.\n* **Water:** Plants get water from the ground through their roots.\n* **Air:** Plants take in a gas from the air called carbon dioxide.\n* They mix all those ingredients together to make sugar and oxygen. The sugar feeds them, and oxygen is what we humans breathe to live! \n\nIsn't that cool? Plants are super important for us and animals. We can eat them, and they help us breathe.\n",
+  "Give me three tips for learning a new language.": "Instruction:\nGive me three tips for learning a new language.\n\nResponse:\nHere are three tips for learning a new language:\n\n1. **Start with the basics:** Learn the alphabet, basic greetings, numbers and common phrases. This will help you get your bearings in the language.\n2. **Use language learning apps/programs:** Apps like Duolingo, Memrise and Babbel can make it easy to start learning a new language.\n3. **Find a language partner or tutor:** This can be helpful to get you speaking with a native-speaker, which can help you learn more effectively.\n\n"
+ },
+ "_note": "before/after hold the verbatim gemma_lm.generate() output (prompt echo + completion), max_length=256, so each is truncated at 256 tokens."
+}

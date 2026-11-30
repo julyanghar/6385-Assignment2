@@ -1,0 +1,101 @@
+Reading 100 bytes:
+Reading at malicious_x = 0xffffffffffffdfc8... Unclear: 0x06=’?’ score=77 (second best: 0x04 score=75)
+Reading at malicious_x = 0xffffffffffffdfc9... Unclear: 0x03=’?’ score=123 (second best: 0x04 score=118)
+Reading at malicious_x = 0xffffffffffffdfca... Success: 0x69=’i’ score=89 (second best: 0x06 score=43)
+Reading at malicious_x = 0xffffffffffffdfcb... Success: 0x73=’s’ score=2 
+Reading at malicious_x = 0xffffffffffffdfcc... Success: 0x20=’ ’ score=2 
+Reading at malicious_x = 0xffffffffffffdfcd... Success: 0x69=’i’ score=2 
+Reading at malicious_x = 0xffffffffffffdfce... Success: 0x73=’s’ score=9 (second best: 0x44 score=2)
+Reading at malicious_x = 0xffffffffffffdfcf... Success: 0x20=’ ’ score=2 
+Reading at malicious_x = 0xffffffffffffdfd0... Success: 0x73=’s’ score=15 (second best: 0x4C score=5)
+Reading at malicious_x = 0xffffffffffffdfd1... Success: 0x6F=’o’ score=2 
+Reading at malicious_x = 0xffffffffffffdfd2... Success: 0x6D=’m’ score=2 
+Reading at malicious_x = 0xffffffffffffdfd3... Unclear: 0x65=’e’ score=75 (second best: 0x03 score=61)
+Reading at malicious_x = 0xffffffffffffdfd4... Success: 0x20=’ ’ score=7 (second best: 0x4D score=1)
+Reading at malicious_x = 0xffffffffffffdfd5... Success: 0x73=’s’ score=2 
+Reading at malicious_x = 0xffffffffffffdfd6... Success: 0x61=’a’ score=11 (second best: 0x44 score=3)
+Reading at malicious_x = 0xffffffffffffdfd7... Success: 0x6D=’m’ score=2 
+Reading at malicious_x = 0xffffffffffffdfd8... Success: 0x70=’p’ score=2 
+Reading at malicious_x = 0xffffffffffffdfd9... Success: 0x6C=’l’ score=2 
+Reading at malicious_x = 0xffffffffffffdfda... Success: 0x65=’e’ score=2 
+Reading at malicious_x = 0xffffffffffffdfdb... Success: 0x20=’ ’ score=2 
+Reading at malicious_x = 0xffffffffffffdfdc... Success: 0x73=’s’ score=2 
+Reading at malicious_x = 0xffffffffffffdfdd... Success: 0x65=’e’ score=2 
+Reading at malicious_x = 0xffffffffffffdfde... Success: 0x6E=’n’ score=11 (second best: 0x44 score=3)
+Reading at malicious_x = 0xffffffffffffdfdf... Success: 0x73=’s’ score=2 
+Reading at malicious_x = 0xffffffffffffdfe0... Success: 0x69=’i’ score=2 
+Reading at malicious_x = 0xffffffffffffdfe1... Success: 0x74=’t’ score=2 
+Reading at malicious_x = 0xffffffffffffdfe2... Success: 0x69=’i’ score=2 
+Reading at malicious_x = 0xffffffffffffdfe3... Success: 0x76=’v’ score=39 (second best: 0x44 score=17)
+Reading at malicious_x = 0xffffffffffffdfe4... Unclear: 0x03=’?’ score=141 (second best: 0x04 score=140)
+Reading at malicious_x = 0xffffffffffffdfe5... Success: 0x20=’ ’ score=2 
+Reading at malicious_x = 0xffffffffffffdfe6... Unclear: 0x64=’d’ score=81 (second best: 0x04 score=64)
+Reading at malicious_x = 0xffffffffffffdfe7... Success: 0x61=’a’ score=9 (second best: 0x09 score=2)
+Reading at malicious_x = 0xffffffffffffdfe8... Success: 0x74=’t’ score=2 
+Reading at malicious_x = 0xffffffffffffdfe9... Success: 0x61=’a’ score=2 
+Reading at malicious_x = 0xffffffffffffdfea... Success: 0x00=’?’ score=10 (second best: 0x03 score=3)
+Reading at malicious_x = 0xffffffffffffdfeb... Unclear: 0x00=’?’ score=120 (second best: 0x06 score=72)
+Reading at malicious_x = 0xffffffffffffdfec... Success: 0x00=’?’ score=46 (second best: 0x04 score=21)
+Reading at malicious_x = 0xffffffffffffdfed... Success: 0x00=’?’ score=3 
+Reading at malicious_x = 0xffffffffffffdfee... Success: 0x00=’?’ score=16 (second best: 0x42 score=6)
+Reading at malicious_x = 0xffffffffffffdfef... Success: 0x00=’?’ score=3 
+Reading at malicious_x = 0xffffffffffffdff0... Success: 0x54=’T’ score=2 
+Reading at malicious_x = 0xffffffffffffdff1... Success: 0x68=’h’ score=43 (second best: 0x0A score=19)
+Reading at malicious_x = 0xffffffffffffdff2... Success: 0x69=’i’ score=2 
+Reading at malicious_x = 0xffffffffffffdff3... Success: 0x73=’s’ score=2 
+Reading at malicious_x = 0xffffffffffffdff4... Success: 0x20=’ ’ score=11 (second best: 0x4A score=3)
+Reading at malicious_x = 0xffffffffffffdff5... Success: 0x69=’i’ score=2 
+Reading at malicious_x = 0xffffffffffffdff6... Success: 0x73=’s’ score=2 
+Reading at malicious_x = 0xffffffffffffdff7... Success: 0x20=’ ’ score=2 
+Reading at malicious_x = 0xffffffffffffdff8... Success: 0x73=’s’ score=2 
+Reading at malicious_x = 0xffffffffffffdff9... Unclear: 0x6F=’o’ score=119 (second best: 0x06 score=104)
+Reading at malicious_x = 0xffffffffffffdffa... Unclear: 0x04=’?’ score=105 (second best: 0x03 score=103)
+Reading at malicious_x = 0xffffffffffffdffb... Unclear: 0x06=’?’ score=136 (second best: 0x04 score=136)
+Reading at malicious_x = 0xffffffffffffdffc... Unclear: 0x03=’?’ score=140 (second best: 0x02 score=137)
+Reading at malicious_x = 0xffffffffffffdffd... Success: 0x6F=’o’ score=2 
+Reading at malicious_x = 0xffffffffffffdffe... Success: 0x74=’t’ score=2 
+Reading at malicious_x = 0xffffffffffffdfff... Unclear: 0x03=’?’ score=158 (second best: 0x06 score=152)
+Reading at malicious_x = 0xffffffffffffe000... Unclear: 0x00=’?’ score=172 (second best: 0x04 score=170)
+Reading at malicious_x = 0xffffffffffffe001... Unclear: 0x72=’r’ score=159 (second best: 0x00 score=155)
+Reading at malicious_x = 0xffffffffffffe002... Unclear: 0x04=’?’ score=147 (second best: 0x06 score=138)
+Reading at malicious_x = 0xffffffffffffe003... Unclear: 0x73=’s’ score=171 (second best: 0x03 score=133)
+Reading at malicious_x = 0xffffffffffffe004... Unclear: 0x00=’?’ score=204 (second best: 0x02 score=203)
+Reading at malicious_x = 0xffffffffffffe005... Unclear: 0x03=’?’ score=171 (second best: 0x00 score=159)
+Reading at malicious_x = 0xffffffffffffe006... Unclear: 0x04=’?’ score=155 (second best: 0x03 score=153)
+Reading at malicious_x = 0xffffffffffffe007... Unclear: 0x03=’?’ score=156 (second best: 0x04 score=148)
+Reading at malicious_x = 0xffffffffffffe008... Success: 0x65=’e’ score=2 
+Reading at malicious_x = 0xffffffffffffe009... Success: 0x20=’ ’ score=2 
+Reading at malicious_x = 0xffffffffffffe00a... Success: 0x73=’s’ score=2 
+Reading at malicious_x = 0xffffffffffffe00b... Success: 0x65=’e’ score=2 
+Reading at malicious_x = 0xffffffffffffe00c... Success: 0x6E=’n’ score=2 
+Reading at malicious_x = 0xffffffffffffe00d... Success: 0x73=’s’ score=2 
+Reading at malicious_x = 0xffffffffffffe00e... Success: 0x69=’i’ score=2 
+Reading at malicious_x = 0xffffffffffffe00f... Unclear: 0x03=’?’ score=149 (second best: 0x04 score=148)
+Reading at malicious_x = 0xffffffffffffe010... Unclear: 0x03=’?’ score=165 (second best: 0x00 score=156)
+Reading at malicious_x = 0xffffffffffffe011... Unclear: 0x00=’?’ score=166 (second best: 0x02 score=151)
+Reading at malicious_x = 0xffffffffffffe012... Unclear: 0x03=’?’ score=145 (second best: 0x04 score=140)
+Reading at malicious_x = 0xffffffffffffe013... Unclear: 0x03=’?’ score=162 (second best: 0x06 score=157)
+Reading at malicious_x = 0xffffffffffffe014... Unclear: 0x03=’?’ score=181 (second best: 0x06 score=171)
+Reading at malicious_x = 0xffffffffffffe015... Unclear: 0x03=’?’ score=157 (second best: 0x06 score=152)
+Reading at malicious_x = 0xffffffffffffe016... Unclear: 0x03=’?’ score=118 (second best: 0x06 score=116)
+Reading at malicious_x = 0xffffffffffffe017... Unclear: 0x03=’?’ score=147 (second best: 0x06 score=133)
+Reading at malicious_x = 0xffffffffffffe018... Unclear: 0x00=’?’ score=164 (second best: 0x03 score=162)
+Reading at malicious_x = 0xffffffffffffe019... Unclear: 0x03=’?’ score=145 (second best: 0x04 score=143)
+Reading at malicious_x = 0xffffffffffffe01a... Unclear: 0x03=’?’ score=163 (second best: 0x06 score=147)
+Reading at malicious_x = 0xffffffffffffe01b... Unclear: 0x00=’?’ score=138 (second best: 0x03 score=113)
+Reading at malicious_x = 0xffffffffffffe01c... Unclear: 0x03=’?’ score=127 (second best: 0x02 score=127)
+Reading at malicious_x = 0xffffffffffffe01d... Unclear: 0x04=’?’ score=98 (second best: 0x03 score=89)
+Reading at malicious_x = 0xffffffffffffe01e... Unclear: 0x00=’?’ score=118 (second best: 0x04 score=109)
+Reading at malicious_x = 0xffffffffffffe01f... Success: 0x52=’R’ score=13 (second best: 0x18 score=4)
+Reading at malicious_x = 0xffffffffffffe020... Success: 0x65=’e’ score=2 
+Reading at malicious_x = 0xffffffffffffe021... Success: 0x61=’a’ score=2 
+Reading at malicious_x = 0xffffffffffffe022... Success: 0x64=’d’ score=9 (second best: 0x18 score=2)
+Reading at malicious_x = 0xffffffffffffe023... Success: 0x69=’i’ score=2 
+Reading at malicious_x = 0xffffffffffffe024... Success: 0x6E=’n’ score=2 
+Reading at malicious_x = 0xffffffffffffe025... Unclear: 0x00=’?’ score=237 (second best: 0x0A score=233)
+Reading at malicious_x = 0xffffffffffffe026... Unclear: 0x03=’?’ score=119 (second best: 0x04 score=116)
+Reading at malicious_x = 0xffffffffffffe027... Unclear: 0x04=’?’ score=128 (second best: 0x06 score=115)
+Reading at malicious_x = 0xffffffffffffe028... Unclear: 0x03=’?’ score=149 (second best: 0x06 score=144)
+Reading at malicious_x = 0xffffffffffffe029... Unclear: 0x04=’?’ score=128 (second best: 0x03 score=124)
+Reading at malicious_x = 0xffffffffffffe02a... Success: 0x62=’b’ score=2 
+Reading at malicious_x = 0xffffffffffffe02b... Unclear: 0x03=’?’ score=139 (second best: 0x04 score=130)
