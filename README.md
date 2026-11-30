@@ -51,7 +51,7 @@ python merge_and_plot.py
 
 This script is section 3 of the starter notebook. We moved it out of the notebook so that merging does not need a CSV upload to Colab. The script keeps only rows where `data == "cifar10"`. This is why the bad rows from the bug in report §3.2, which used synthetic data, cannot reach the results.
 
-`_build/` holds the files that turn `report.md` into `report.pdf`: a Pandoc filter, a LaTeX header, the report text with its title block, and some older screenshots we used to check the layout. To build the PDF again, run `sh _build/build.sh` from inside `gpu_tpu/`. It needs Pandoc and XeLaTeX.
+`_build/` holds the files that turn `report.md` into `report.pdf`: a Pandoc filter, a LaTeX header, and the report text with its title block. To build the PDF again, run `sh _build/build.sh` from inside `gpu_tpu/`. It needs Pandoc and XeLaTeX.
 
 ### How to run it again
 

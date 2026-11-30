@@ -3,8 +3,8 @@
 # report_build.md is report.md plus the title block (author, date, attached files).
 # Image paths inside the report are relative to gpu_tpu/, which is why we run from there.
 #
-# landscape.lua is deliberately NOT used: wrapping the two 9-column tables in a
-# landscape environment forced a page break that separated each table from its
+# The two 9-column tables are deliberately NOT rotated into landscape: a
+# landscape environment forces a page break, which separated each table from its
 # caption and left two near-blank pages.  At \footnotesize (header.tex) both
 # tables fit the portrait text block.
 set -e
