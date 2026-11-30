@@ -1,8 +1,8 @@
-# 6385 — November Assignments
+# 6385 — Assignment 2
 
-Two independent assignments, one per top-level directory. Each directory is self-contained: it holds the assignment handout, the report, the code that was run, and every raw log and CSV the report's numbers come from.
+Two experiments, one per top-level directory. Each directory is self-contained: it holds the experiment handout, the report, the code that was run, and every raw log and CSV the report's numbers come from.
 
-| Directory | Assignment | Report to grade | Outcome in one line |
+| Directory | Experiment | Report to grade | Outcome in one line |
 |---|---|---|---|
 | [`gpu_tpu/`](gpu_tpu/) | Comparing GPUs and TPUs on Google Colab (Parts 1–3) | [`gpu_tpu/report.md`](gpu_tpu/report.md) | All three parts run on both a T4 GPU and a v5e-1 TPU. |
 | [`meltdown_spectre/`](meltdown_spectre/) | Experiments with Meltdown and Spectre attacks | [`meltdown_spectre/report-meltdown-spectre.md`](meltdown_spectre/report-meltdown-spectre.md) | Spectre v1 reproduced (best run 34/34 bytes); Meltdown not reproduced — the host CPU is AMD and not affected. |
