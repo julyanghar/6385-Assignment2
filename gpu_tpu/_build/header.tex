@@ -1,4 +1,15 @@
 \usepackage[htt]{hyphenat}
+\usepackage{pdflscape}    % landscape.lua wraps wide tables in \begin{landscape}
+% Latin Modern has no glyph for these; without a mapping they vanish from the PDF.
+\usepackage{newunicodechar}
+\newunicodechar{∈}{\ensuremath{\in}}
+\newunicodechar{≈}{\ensuremath{\approx}}
+\newunicodechar{≤}{\ensuremath{\leq}}
+\newunicodechar{≥}{\ensuremath{\geq}}
+\newunicodechar{≫}{\ensuremath{\gg}}
+\newunicodechar{⁰}{\ensuremath{{}^{0}}}
+\newunicodechar{⁸}{\ensuremath{{}^{8}}}
+\newunicodechar{⁻}{\ensuremath{{}^{-}}}
 \usepackage{etoolbox}
 \usepackage{needspace}
 \AtBeginEnvironment{longtable}{\footnotesize\setlength{\tabcolsep}{3pt}}
